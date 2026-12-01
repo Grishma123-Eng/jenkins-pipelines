@@ -5,7 +5,7 @@
     description: |
         Do not edit this job through the web!
         Weekly QA digest of package testing, tarball and docker jobs on ps80, pxc, pxb and ps57.
-        Posts to #mysql-qa-job unless DRY_RUN is ticked.
+        Posts to #qa-server-eng unless DRY_RUN is ticked.
         Code and job lists: misc/qa-weekly-ci-digest/
     concurrent: false
     properties:

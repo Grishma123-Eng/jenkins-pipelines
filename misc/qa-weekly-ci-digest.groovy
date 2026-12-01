@@ -22,7 +22,7 @@ pipeline {
         disableConcurrentBuilds()
     }
     parameters {
-        string(name: 'SLACK_CHANNEL', defaultValue: '#mysql-qa-job',
+        string(name: 'SLACK_CHANNEL', defaultValue: '#qa-server-eng',
                description: 'Slack channel name or ID. Empty = build the digest, do not post.')
         booleanParam(name: 'DRY_RUN', defaultValue: false,
                description: 'Ticked = build the digest but do not post to Slack (preview only).')
